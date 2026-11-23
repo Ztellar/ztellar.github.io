@@ -49,7 +49,7 @@ export const en: Dict = {
     featured: {
       name: 'Spot Ticket',
       tagline: 'Tickets that can’t be counterfeited, with fair resale.',
-      context: 'Personal project · MVP in controlled pilots · TICSUR 2026, Temuco',
+      context: 'Founder · Spot Ticket SpA · Live, ahead of launch · TICSUR 2026, Temuco',
       originHeading: 'Why it exists',
       origin: [
         'Spot Ticket comes from three sides of the same experience. As part of the audience, I kept seeing ticket scams in Facebook groups. As a musician, I organized shows with my former bands and saw from the inside how hard it is to sell tickets in an orderly way. And as a fan, I’ve gone to see several of my favorite bands live.',
@@ -137,12 +137,22 @@ export const en: Dict = {
     builtWith: 'Built with Astro · stars from the Yale Bright Star Catalog',
   },
   cv: {
-    title: 'Full-Stack Developer · Computer Science Engineering student',
+    title: 'Founder of Spot Ticket · Full-Stack Developer · Computer Science Engineering student',
     summary:
-      'Full-stack developer with experience in web platforms, data pipelines and production applications. Currently interning at ESO’s Paranal Observatory.',
+      'Full-stack developer with experience in web platforms, data pipelines and production applications. I founded Spot Ticket, a ticketing platform for concerts in Chile, and I am currently interning at ESO’s Paranal Observatory.',
     location: 'Temuco, Chile',
     experienceHeading: 'Experience',
     experience: [
+      {
+        role: 'Founder and Developer',
+        company: 'Spot Ticket SpA',
+        period: 'Dec 2025 — Present',
+        bullets: [
+          'Ticketing platform in production (spoticket.cl): 5 NestJS microservices on Google Cloud Run, a Next.js web app, and Expo apps for fans and for door validation.',
+          'MercadoPago payments, resale with a price cap and royalties, Fan Clubs, and tickets minted as Solana cNFTs, validated by rotating QR code or NFC, including offline.',
+          'Incorporated the company in October 2026; compliance with Chile’s data protection law (Ley 21.719) and over 1,600 automated tests on every deploy.',
+        ],
+      },
       {
         role: 'Winter Intern',
         company: 'ESO · Paranal Observatory',

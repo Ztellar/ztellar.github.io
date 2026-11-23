@@ -49,7 +49,7 @@ export const es: Dict = {
     featured: {
       name: 'Spot Ticket',
       tagline: 'Entradas que no se pueden falsificar, con reventa justa.',
-      context: 'Proyecto personal · MVP en pilotos controlados · TICSUR 2026, Temuco',
+      context: 'Fundador · Spot Ticket SpA · En producción, antes del lanzamiento · TICSUR 2026, Temuco',
       originHeading: 'Por qué existe',
       origin: [
         'Spot Ticket nace de tres lados de la misma experiencia. Como público, vi una y otra vez fraudes con entradas en grupos de Facebook. Como músico, organicé eventos con mis bandas anteriores y conocí desde adentro lo difícil que es vender entradas de forma ordenada. Y como fan, he ido a ver en vivo a varios de mis grupos favoritos.',
@@ -137,12 +137,22 @@ export const es: Dict = {
     builtWith: 'Hecho con Astro · estrellas del Yale Bright Star Catalog',
   },
   cv: {
-    title: 'Full-Stack Developer · Estudiante de Ingeniería Civil Informática',
+    title: 'Fundador de Spot Ticket · Full-Stack Developer · Estudiante de Ingeniería Civil Informática',
     summary:
-      'Desarrollador full-stack con experiencia en plataformas web, pipelines de datos y aplicaciones en producción. Actualmente en práctica en el Observatorio Paranal de ESO.',
+      'Desarrollador full-stack con experiencia en plataformas web, pipelines de datos y aplicaciones en producción. Fundé Spot Ticket, una ticketera para conciertos en Chile, y hoy hago mi práctica en el Observatorio Paranal de ESO.',
     location: 'Temuco, Chile',
     experienceHeading: 'Experiencia',
     experience: [
+      {
+        role: 'Fundador y desarrollador',
+        company: 'Spot Ticket SpA',
+        period: 'Dic 2025 — Actualidad',
+        bullets: [
+          'Plataforma de ticketing en producción (spoticket.cl): 5 microservicios en NestJS sobre Google Cloud Run, web en Next.js y apps en Expo para el público y para validar en la puerta.',
+          'Pagos con MercadoPago, reventa con precio máximo y regalías, Fan Clubs, y entradas emitidas como cNFT en Solana que se validan con QR rotativo o NFC, también sin conexión.',
+          'Constituí la SpA en octubre de 2026; cumplimiento de la Ley 21.719 y más de 1.600 pruebas automatizadas en cada despliegue.',
+        ],
+      },
       {
         role: 'Práctica de Invierno',
         company: 'ESO · Observatorio Paranal',
