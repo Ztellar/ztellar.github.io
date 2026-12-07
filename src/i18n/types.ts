@@ -10,6 +10,19 @@ export interface Waypoint {
   label: string;
 }
 
+export interface Project {
+  name: string;
+  tagline: string;
+  context: string;
+  originHeading: string;
+  origin: string[];
+  whatHeading: string;
+  what: string[];
+  stack: string[];
+  url: string;
+  visit: string;
+}
+
 export interface OtherWork {
   name: string;
   org: string;
@@ -37,7 +50,7 @@ export interface Dict {
       ariaLabel: string;
       inner: string;
       outer: string;
-      /** Hitos a lo largo de la transferencia, en orden: del origen (Temuco) al destino (Paranal). */
+      /** Hitos a lo largo de la transferencia, en orden: del origen (Temuco) a hoy. */
       waypoints: Waypoint[];
       caption: string;
     };
@@ -45,19 +58,8 @@ export interface Dict {
   work: {
     heading: string;
     intro: string;
-    featured: {
-      name: string;
-      tagline: string;
-      context: string;
-      originHeading: string;
-      origin: string[];
-      whatHeading: string;
-      what: string[];
-      stack: string[];
-      url: string;
-      visit: string;
-    };
-    eso: { name: string; context: string; text: string[]; stack: string[] };
+    /** Proyectos propios destacados, en orden. Paranal y los demás cargos van en `others`. */
+    projects: Project[];
     othersHeading: string;
     others: OtherWork[];
     stackHeading: string;
