@@ -16,7 +16,7 @@ export const en: Dict = {
   hero: {
     kicker: 'Temuco → Paranal · Chile',
     name: 'Benjamín Salamanca',
-    role: 'Full-stack developer · Computer Science Engineering, UFRO',
+    role: 'Full-stack developer · Computer Science Engineering graduate, UFRO',
     ctaStory: 'Read the story',
     ctaWork: 'See my work',
   },
@@ -137,7 +137,7 @@ export const en: Dict = {
     builtWith: 'Built with Astro · stars from the Yale Bright Star Catalog',
   },
   cv: {
-    title: 'Founder of Spot Ticket · Full-Stack Developer · Computer Science Engineering student',
+    title: 'Founder of Spot Ticket · Full-Stack Developer · Computer Science Engineering graduate',
     summary:
       'Full-stack developer with experience in web platforms, data pipelines and production applications. I founded Spot Ticket, a ticketing platform for concerts in Chile, and I am currently interning at ESO’s Paranal Observatory.',
     location: 'Temuco, Chile',
@@ -213,7 +213,7 @@ export const en: Dict = {
     education: {
       degree: 'Computer Science Engineering (Ingeniería Civil Informática)',
       school: 'Universidad de La Frontera',
-      period: '2021 — Present',
+      period: '2021 — 2026',
     },
   },
 };

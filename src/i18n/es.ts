@@ -16,7 +16,7 @@ export const es: Dict = {
   hero: {
     kicker: 'Temuco → Paranal · Chile',
     name: 'Benjamín Salamanca',
-    role: 'Desarrollador full-stack · Ingeniería Civil Informática, UFRO',
+    role: 'Desarrollador full-stack · Egresado de Ingeniería Civil Informática, UFRO',
     ctaStory: 'Leer la historia',
     ctaWork: 'Ver mi trabajo',
   },
@@ -137,7 +137,7 @@ export const es: Dict = {
     builtWith: 'Hecho con Astro · estrellas del Yale Bright Star Catalog',
   },
   cv: {
-    title: 'Fundador de Spot Ticket · Full-Stack Developer · Estudiante de Ingeniería Civil Informática',
+    title: 'Fundador de Spot Ticket · Full-Stack Developer · Egresado de Ingeniería Civil Informática',
     summary:
       'Desarrollador full-stack con experiencia en plataformas web, pipelines de datos y aplicaciones en producción. Fundé Spot Ticket, una ticketera para conciertos en Chile, y hoy hago mi práctica en el Observatorio Paranal de ESO.',
     location: 'Temuco, Chile',
@@ -210,6 +210,6 @@ export const es: Dict = {
       { label: 'Herramientas IA', items: ['Claude Code', 'GitHub Copilot', 'OpenCode'] },
     ],
     educationHeading: 'Educación',
-    education: { degree: 'Ingeniería Civil Informática', school: 'Universidad de La Frontera', period: '2021 — Actualidad' },
+    education: { degree: 'Ingeniería Civil Informática', school: 'Universidad de La Frontera', period: '2021 — 2026' },
   },
 };
