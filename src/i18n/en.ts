@@ -5,7 +5,7 @@ export const en: Dict = {
   meta: {
     title: 'Benjamín Salamanca — Full-Stack Developer',
     description:
-      'Benjamín Salamanca wanted to study Astronomy, ended up in Computer Science, and is now interning at ESO’s Paranal Observatory. Full-stack developer in Temuco, Chile.',
+      'Benjamín Salamanca wanted to study Astronomy, ended up in Computer Science, and interned at ESO’s Paranal Observatory. Full-stack developer in Temuco, Chile.',
   },
   nav: { story: 'Story', work: 'Work', offline: 'Off the clock', contact: 'Contact', cv: 'CV' },
   langSwitch: { otherPath: '/', otherLabel: 'ES', ariaLabel: 'Cambiar a español' },
@@ -26,7 +26,7 @@ export const en: Dict = {
       'I have always liked astronomy. There was no single moment or book that changed everything: it was simply always there. When it was time to choose a degree I wanted to study it, but that meant leaving Temuco, and it wasn’t possible.',
       'I enrolled in Computer Science Engineering at Universidad de La Frontera. It wasn’t the original plan, but there I found something else I like: building complete systems, from the data all the way to the screen someone uses every day.',
       'Along the way I taught robotics and game development to school students at Fundación Mustakis, did my internships in transport and services, and started working on an application in production in two countries.',
-      'In 2026 the orbit closed: I’m now interning at ESO’s Paranal Observatory, working on the infrastructure that records what happens in its telescopes and instruments. I didn’t take the direct route, but I got there.',
+      'In 2026 the orbit closed: I interned at ESO’s Paranal Observatory, working on the infrastructure that records what happens in its telescopes and instruments. I didn’t take the direct route, but I got there.',
     ],
     orbit: {
       ariaLabel: 'Diagram of a transfer orbit from Temuco to Paranal, with the milestones along the way.',
@@ -68,7 +68,7 @@ export const en: Dict = {
     },
     eso: {
       name: 'Paranal Observatory · ESO',
-      context: 'Winter internship · Jul 2026 — present',
+      context: 'Winter internship · Jul — Dec 2026',
       text: [
         'Migrating critical observatory components: the telescope and instrument log collector now communicates over Kafka.',
         'Modernizing dashboards built on legacy Grafana versions.',
@@ -80,7 +80,7 @@ export const en: Dict = {
       {
         name: '3tiz',
         org: 'SM Factory',
-        period: '2025 — now',
+        period: '2025 — 2026',
         text: 'Corrective and evolutionary maintenance of a Flask + Angular/Ionic app in production in the Dominican Republic and the US.',
       },
       {
@@ -139,7 +139,7 @@ export const en: Dict = {
   cv: {
     title: 'Founder of Spot Ticket · Full-Stack Developer · Computer Science Engineering graduate',
     summary:
-      'Full-stack developer with experience in web platforms, data pipelines and production applications. I founded Spot Ticket, a ticketing platform for concerts in Chile, and I am currently interning at ESO’s Paranal Observatory.',
+      'Full-stack developer with experience in web platforms, data pipelines and production applications. I founded Spot Ticket, a ticketing platform for concerts in Chile, and I interned at ESO’s Paranal Observatory.',
     location: 'Temuco, Chile',
     experienceHeading: 'Experience',
     experience: [
@@ -156,7 +156,7 @@ export const en: Dict = {
       {
         role: 'Winter Intern',
         company: 'ESO · Paranal Observatory',
-        period: 'Jul 2026 — Present',
+        period: 'Jul 2026 — Dec 2026',
         bullets: [
           'Migrating critical observatory components: the telescope and instrument log collector now communicates over Kafka.',
           'Modernizing dashboards built on legacy Grafana versions.',
@@ -165,7 +165,7 @@ export const en: Dict = {
       {
         role: 'Full-Stack Developer',
         company: 'SM Factory',
-        period: 'Sept 2025 — Present',
+        period: 'Sept 2025 — Dec 2026',
         bullets: [
           'Maintainer of "3tiz", deployed in the Dominican Republic and the United States.',
           'Corrective and evolutionary maintenance of a production Flask + Angular/Ionic/Capacitor app.',

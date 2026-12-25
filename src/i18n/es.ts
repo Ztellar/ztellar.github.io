@@ -5,7 +5,7 @@ export const es: Dict = {
   meta: {
     title: 'Benjamín Salamanca — Full-Stack Developer',
     description:
-      'Benjamín Salamanca: quería estudiar Astronomía, terminó en Informática y hoy hace su práctica en el Observatorio Paranal de ESO. Desarrollador full-stack en Temuco, Chile.',
+      'Benjamín Salamanca: quería estudiar Astronomía, terminó en Informática e hizo su práctica en el Observatorio Paranal de ESO. Desarrollador full-stack en Temuco, Chile.',
   },
   nav: { story: 'Historia', work: 'Trabajo', offline: 'Fuera del código', contact: 'Contacto', cv: 'CV' },
   langSwitch: { otherPath: '/en/', otherLabel: 'EN', ariaLabel: 'Switch to English' },
@@ -26,7 +26,7 @@ export const es: Dict = {
       'Siempre me gustó la astronomía. No hubo un momento puntual ni un libro que lo cambiara todo: simplemente estuvo ahí desde siempre. Cuando llegó la hora de elegir carrera quería estudiarla, pero eso significaba irme de Temuco, y no fue posible.',
       'Entré a Ingeniería Civil Informática en la Universidad de La Frontera. No era el plan original, pero ahí encontré otra cosa que me gusta: construir sistemas completos, desde los datos hasta la pantalla que alguien usa todos los días.',
       'En el camino enseñé robótica y creación de videojuegos a escolares en la Fundación Mustakis, hice mis prácticas en transporte y servicios, y empecé a trabajar manteniendo una aplicación en producción en dos países.',
-      'En 2026 la órbita se cerró: hoy hago mi práctica en ESO, en el Observatorio Paranal, trabajando en la infraestructura que registra lo que pasa en sus telescopios e instrumentos. No llegué por el camino directo, pero llegué.',
+      'En 2026 la órbita se cerró: hice mi práctica en ESO, en el Observatorio Paranal, trabajando en la infraestructura que registra lo que pasa en sus telescopios e instrumentos. No llegué por el camino directo, pero llegué.',
     ],
     orbit: {
       ariaLabel: 'Diagrama de una órbita de transferencia desde Temuco hasta Paranal, con los hitos del camino.',
@@ -68,7 +68,7 @@ export const es: Dict = {
     },
     eso: {
       name: 'Observatorio Paranal · ESO',
-      context: 'Práctica de invierno · jul 2026 — actualidad',
+      context: 'Práctica de invierno · jul — dic 2026',
       text: [
         'Migración de componentes críticos del observatorio: la comunicación del log collector de telescopios e instrumentos pasa a Kafka.',
         'Modernización de dashboards construidos en versiones antiguas de Grafana.',
@@ -80,7 +80,7 @@ export const es: Dict = {
       {
         name: '3tiz',
         org: 'SM Factory',
-        period: '2025 — hoy',
+        period: '2025 — 2026',
         text: 'Mantención correctiva y evolutiva de una app Flask + Angular/Ionic en producción en República Dominicana y EE.UU.',
       },
       {
@@ -139,7 +139,7 @@ export const es: Dict = {
   cv: {
     title: 'Fundador de Spot Ticket · Full-Stack Developer · Egresado de Ingeniería Civil Informática',
     summary:
-      'Desarrollador full-stack con experiencia en plataformas web, pipelines de datos y aplicaciones en producción. Fundé Spot Ticket, una ticketera para conciertos en Chile, y hoy hago mi práctica en el Observatorio Paranal de ESO.',
+      'Desarrollador full-stack con experiencia en plataformas web, pipelines de datos y aplicaciones en producción. Fundé Spot Ticket, una ticketera para conciertos en Chile, e hice mi práctica en el Observatorio Paranal de ESO.',
     location: 'Temuco, Chile',
     experienceHeading: 'Experiencia',
     experience: [
@@ -156,7 +156,7 @@ export const es: Dict = {
       {
         role: 'Práctica de Invierno',
         company: 'ESO · Observatorio Paranal',
-        period: 'Jul 2026 — Actualidad',
+        period: 'Jul 2026 — Dic 2026',
         bullets: [
           'Migración de componentes críticos del observatorio: la comunicación del log collector de telescopios e instrumentos pasa a Kafka.',
           'Modernización de dashboards construidos en versiones antiguas de Grafana.',
@@ -165,7 +165,7 @@ export const es: Dict = {
       {
         role: 'Full-Stack Developer',
         company: 'SM Factory',
-        period: 'Sept 2025 — Actualidad',
+        period: 'Sept 2025 — Dic 2026',
         bullets: [
           'Mantenedor del proyecto "3tiz", desplegado en República Dominicana y Estados Unidos.',
           'Mantenciones correctivas y evolutivas sobre una app Flask + Angular/Ionic/Capacitor en producción.',
